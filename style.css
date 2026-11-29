@@ -1,0 +1,88 @@
+@font-face {
+    font-family: 'Norse';
+    src: url('./assets/Norse.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Norse Bold';
+    src: url('./assets/Norsebold.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+* {
+    overflow: hidden;
+}
+body {
+    display: flex;
+}
+.left {
+    background-image: url('./assets/background.jpg');
+    color: white;
+    height: 98vh;
+    width: 35vw;
+    font-family: 'Norse', sans-serif;
+    text-align: center;
+}
+.right {
+    height: 98vh;
+    width: 65vw;
+    background-color: lightgrey;
+    font-size: 24px;
+    font-weight: 400;
+}
+.right > p,
+.right > button,
+.lighter > * {
+    margin: 32px;
+ }
+.lighter {
+    background-color: white;
+}
+a {
+    color: white;
+}
+.left > .shade {
+    background-color: black;
+    opacity: 0.5;
+    margin: 10vh 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.left > .shade > img {
+    height: 12vw;
+    width: 10vw;
+    opacity: 1;
+}
+.left p {
+    margin: 60vh 0 0 0;
+}
+.left > .shade > span {
+    font-family: 'Norse Bold';
+    font-size: 84px;
+}
+form {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+}
+.skewer {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.bundle {
+    display: flex;
+    flex-direction: column;
+}
+.right a {
+    color: green;
+}
+:user-invalid {
+    border: 2px solid red;
+}
+:user-valid {
+    border: 2px solid green;
+}
